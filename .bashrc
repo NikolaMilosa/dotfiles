@@ -73,3 +73,4 @@ for file in /home/nikola/bash-utils/*.sh; do
     [ -f "$file" ] && source "$file"
 done
 
+export PATH="$PATH:/home/nikola/.dotnet/tools"
