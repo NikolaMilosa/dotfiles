@@ -409,6 +409,14 @@ context_menu {
 // Default: a "keybinds" folder in the config directory
 //
 // keybinds_dir "/path/to/my/keybinds_dir"
+keybinds preset="default" primary="Ctrl" secondary="Alt"{
+    normal {
+    }
+    pane {
+    }
+    locked {
+    }
+}
 
 // Enable or disable the rendering of styled and colored underlines (undercurl).
 // May need to be disabled for certain unsupported terminals
